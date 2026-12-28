@@ -34,7 +34,7 @@ The number of game releases increased substantially from the mid-1990s, with mor
    <img src = "images/lollypop.PNG">
 </p>
 
-#### Platform Sales Since 2010
+#### Platform Sales (2010–2016)
 
 PS3 and X360 recorded the highest cumulative sales among the platforms analyzed from 2010 onwards. Platform sales varied across regions, highlighting differences in market preferences.
 
